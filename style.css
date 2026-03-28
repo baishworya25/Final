@@ -50,7 +50,8 @@ table{
 }
 
 .content-area {
-    padding: 40px;
+    padding: 30px 50px;
+    overflow: hidden;
 }
 
 th, td {
@@ -79,4 +80,10 @@ input[type="submit"] {
 
 input[type="submit"]:hover {
     background-color: #1a1a1a;
+}
+
+img {
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    margin-bottom: 10px
 }
